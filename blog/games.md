@@ -13,6 +13,14 @@ At FartLabs, we're passionate about developer tools, but we also love creating
 interactive experiences that spark creativity. That's why we explore new and old
 tech to build fun games that push the boundaries of what's possible!
 
+## Iridelphin
+
+A Frutiger Aero ocean, and you are the dolphin. It's the first game from
+FartLabs Studio, and it's still growing. [Read the announcement](/iridelphin).
+
+- Play online: <https://iridelphin.etok.me>
+- Source code: <https://github.com/FartLabs/iridelphin>
+
 ## Fart Concentration
 
 We're excited to introduce _Fart Concentration_, a fun and challenging memory
