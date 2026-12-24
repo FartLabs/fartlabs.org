@@ -1,5 +1,5 @@
 ---
-title: "Iridelphin, the first FartLabs Studio game"
+title: "Iridelphin, a new game from FartLabs Studio"
 description: "A Frutiger Aero ocean, and you are the dolphin. Play the first release of Iridelphin in your browser."
 authors:
   - name: "Ethan Davidson"
@@ -9,8 +9,9 @@ date: 2026-12-24
 toc: false
 ---
 
-Today we're sharing **Iridelphin**, the first game from FartLabs Studio. It's an
-ocean, and you are the dolphin.
+Today we're sharing **Iridelphin**, a new game from FartLabs Studio. It's an
+ocean, and you are the dolphin. It's our second game, after
+[Fart Concentration](/games).
 
 [![Dolphins leaping through a green hoop above a bright blue sea](/iridelphin-cover.jpg)](https://iridelphin.fartlabs.org)
 

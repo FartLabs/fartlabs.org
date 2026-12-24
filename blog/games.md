@@ -15,8 +15,8 @@ tech to build fun games that push the boundaries of what's possible!
 
 ## Iridelphin
 
-A Frutiger Aero ocean, and you are the dolphin. It's the first game from
-FartLabs Studio, and it's still growing. [Read the announcement](/iridelphin).
+A Frutiger Aero ocean, and you are the dolphin. It's our newest game, and it's
+still growing. [Read the announcement](/iridelphin).
 
 - Play online: <https://iridelphin.fartlabs.org>
 - Source code: <https://github.com/FartLabs/iridelphin>
