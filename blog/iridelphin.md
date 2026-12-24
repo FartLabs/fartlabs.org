@@ -12,9 +12,9 @@ toc: false
 Today we're sharing **Iridelphin**, the first game from FartLabs Studio. It's an
 ocean, and you are the dolphin.
 
-[![Dolphins leaping through a green hoop above a bright blue sea](/iridelphin-cover.jpg)](https://iridelphin.etok.me)
+[![Dolphins leaping through a green hoop above a bright blue sea](/iridelphin-cover.jpg)](https://iridelphin.fartlabs.org)
 
-- Play online: <https://iridelphin.etok.me>
+- Play online: <https://iridelphin.fartlabs.org>
 - Source code: <https://github.com/FartLabs/iridelphin>
 
 It's free, there's nothing to install, and it runs on phones, tablets, and
@@ -39,7 +39,7 @@ a whole living sea of it.
   like the real animal.
 - **Share a world.** Every seed grows its own sea. Send the link, and a friend
   swims in the same one. We're fond of
-  [the first reef](https://iridelphin.etok.me/?seed=2007).
+  [the first reef](https://iridelphin.fartlabs.org/?seed=2007).
 
 The game has no image, model, or sound files. Every fish, wave, and chime is
 drawn or played by code.

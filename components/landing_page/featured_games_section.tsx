@@ -11,7 +11,7 @@ export function FeaturedGamesSection() {
         <GameSection
           color="turquoise"
           titleHTML={
-            <Link href="https://iridelphin.etok.me/">
+            <Link href="https://iridelphin.fartlabs.org/">
               Iridelphin
             </Link>
           }
