@@ -18,8 +18,8 @@ export function FeaturedGamesSection() {
           descriptionHTML={
             <P>
               A Frutiger Aero ocean, and you are the dolphin. Leap through
-              hoops, find 54 creatures, and share your world with a link. An
-              early release, open source on{" "}
+              hoops, find more than 50 creatures, and share your world with a
+              link. An early release, open source on{" "}
               <Button href="https://github.com/FartLabs/iridelphin">
                 GitHub★
               </Button>!
