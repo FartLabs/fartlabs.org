@@ -36,8 +36,8 @@ a whole living sea of it.
   and touch work too.
 - **Fly.** Sprint out of the water, land a triple backflip through a hoop, and
   try not to belly flop.
-- **Look closer.** There are 54 kinds of creature to find, and each one behaves
-  like the real animal.
+- **Look closer.** There are more than 50 kinds of creature to find, and each
+  one behaves like the real animal.
 - **Share a world.** Every seed grows its own sea. Send the link, and a friend
   swims in the same one. We're fond of
   [the first reef](https://iridelphin.fartlabs.org/?seed=2007).
